@@ -1,0 +1,400 @@
+{
+ "validation": [
+  {
+   "m": 1.0,
+   "f": 0.5,
+   "alpha": 1.0,
+   "D": 20,
+   "g": 1.0,
+   "kappa": 1.0,
+   "Laplace": 0.35,
+   "direct MC": 0.3495
+  },
+  {
+   "m": 0.8,
+   "f": 0.5,
+   "alpha": 1.0,
+   "D": 20,
+   "g": 1.0,
+   "kappa": 1.0,
+   "Laplace": 0.2765,
+   "direct MC": 0.2751
+  },
+  {
+   "m": 3.0,
+   "f": 0.2,
+   "alpha": 1.0,
+   "D": 20,
+   "g": 1.0,
+   "kappa": 1.0,
+   "Laplace": 0.5382,
+   "direct MC": 0.5385
+  },
+  {
+   "m": 2.0,
+   "f": 0.5,
+   "alpha": 1.0,
+   "D": 30,
+   "g": 0.5,
+   "kappa": 1.0,
+   "Laplace": 0.5208,
+   "direct MC": 0.5219
+  },
+  {
+   "m": 50.0,
+   "f": 0.01,
+   "alpha": 1.0,
+   "D": 20,
+   "g": 1.0,
+   "kappa": 1.0,
+   "Laplace": 0.4963,
+   "direct MC": 0.4975
+  },
+  {
+   "m": 0.5,
+   "f": 0.1,
+   "alpha": 1.0,
+   "D": 20,
+   "g": 0.5,
+   "kappa": 30.0,
+   "Laplace": 0.307,
+   "direct MC": 0.3075
+  }
+ ],
+ "budget_kappa_open": {
+  "summary": {
+   "n": 1000000,
+   "P(x>1)": 0.44508,
+   "P(x>1 | AB)": 0.89026,
+   "median log10 x | AB": 33.526298300941335,
+   "5% log10 x | AB": -6.941319212177666,
+   "95% log10 x | AB": 73.87988581258661,
+   "std log10 x | AB": 25.6498955899796,
+   "P_lower mean": 0.4450743931118791,
+   "P_lower mean | AB": 0.8902858902508568,
+   "P(P_lower>0.5 | AB)": 0.8903291106830452,
+   "P(P_lower>0.9 | AB)": 0.8808956579313214,
+   "P(P_lower<0.01 | AB)": 0.09045793052130029,
+   "P(0.01<P_lower<0.9 | AB)": 0.028646411547378296
+  },
+  "κ at every layer: P_lower mean | AB": 0.8925471043819694,
+  "SIA": {
+   "P_SIA(x>1)": 1.0,
+   "P_SIA(x>1 | AB)": 1.0,
+   "P_lower SIA": 1.0,
+   "effective sample size (ESS)": 1.0,
+   "share of the heaviest single sample": 1.0,
+   "log10 max S": 2819.155609011861
+  },
+  "measure_SSA": {
+   "samples (AB true)": 29918,
+   "single pool: mean P_lower": 0.8881587608922237,
+   "per chain: mean P_lower": 0.6187945387478838,
+   "single pool: P(P_lower>0.5)": 0.8886623437395548,
+   "per chain: P(P_lower>0.5)": 0.6155157430309512,
+   "same majority verdict": 0.7268533992913965,
+   "|difference| 95%": 0.9999984117728381,
+   "|difference| max": 0.9999999999965166,
+   "P(|difference|>0.1)": 0.29878334113242866,
+   "|log10 x|<1 share of samples": 0.018851527508523296,
+   "|log10 x|<1: mean |difference|": 0.17800864886849413,
+   "|log10 x|<1: P(|difference|>0.1)": 0.36347517730496454,
+   "|log10 x|<1: same majority verdict": 0.8085106382978723
+  },
+  "sobol_log10x": {
+   "N": 0.0032177072221232254,
+   "P(T)": 0.0012237514334136788,
+   "P(B|T)": 0.0001896380837958869,
+   "P(E|T,B)": 0.004553900205498773,
+   "P(K|T,B,E)": 0.0012492481928241396,
+   "κ": 0.8936306523837068,
+   "α": 0.07245873346303511,
+   "η": 0.010689042090311827,
+   "_sum (excluding interactions)": 0.9872126730747094,
+   "_Var(log10 x)": 657.917143776855
+  },
+  "alpha_conditional P(x>1|AB)": {
+   "α∈[0,0.5)": 0.9698882705042536,
+   "α∈[0.5,1.0)": 0.8984386719711016,
+   "α∈[1.0,1.5)": 0.8025649942440521
+  }
+ },
+ "budget_kappa1": {
+  "summary": {
+   "n": 1000000,
+   "P(x>1)": 0.078134,
+   "P(x>1 | AB)": 0.156139,
+   "median log10 x | AB": -8.40128726669084,
+   "5% log10 x | AB": -22.5941631487931,
+   "95% log10 x | AB": 5.586422438440672,
+   "std log10 x | AB": 8.361616826118306,
+   "P_lower mean": 0.08148695224094399,
+   "P_lower mean | AB": 0.1629990063288626,
+   "P(P_lower>0.5 | AB)": 0.16021867367574608,
+   "P(P_lower>0.9 | AB)": 0.14580045326980354,
+   "P(P_lower<0.01 | AB)": 0.7851329104682121,
+   "P(0.01<P_lower<0.9 | AB)": 0.06906663626198435
+  },
+  "SIA": {
+   "P_SIA(x>1)": 1.0,
+   "P_SIA(x>1 | AB)": 1.0,
+   "P_lower SIA": 1.0,
+   "effective sample size (ESS)": 1.0609778169998965,
+   "share of the heaviest single sample": 0.9703864234906138,
+   "log10 max S": 2757.3840011015927
+  },
+  "measure_SSA": {
+   "samples (AB true)": 29918,
+   "single pool: mean P_lower": 0.15978463068636134,
+   "per chain: mean P_lower": 0.15726328370783704,
+   "single pool: P(P_lower>0.5)": 0.15726318604184772,
+   "per chain: P(P_lower>0.5)": 0.15555852663948125,
+   "same majority verdict": 0.9982953405976336,
+   "|difference| 95%": 0.0029420354871377125,
+   "|difference| max": 0.7341573852306071,
+   "P(|difference|>0.1)": 0.007854803128551373,
+   "|log10 x|<1 share of samples": 0.052109098201751455,
+   "|log10 x|<1: mean |difference|": 0.041122920790126166,
+   "|log10 x|<1: P(|difference|>0.1)": 0.14881334188582424,
+   "|log10 x|<1: same majority verdict": 0.967928159076331
+  },
+  "sobol_log10x": {
+   "N": 0.029979538242169142,
+   "P(T)": 0.010404151911340712,
+   "P(B|T)": 0.0012358121631298174,
+   "P(E|T,B)": 0.042490030308033916,
+   "P(K|T,B,E)": 0.011041434913662334,
+   "κ": 0.0,
+   "α": 0.6861529128442868,
+   "η": 0.09635399544872007,
+   "_sum (excluding interactions)": 0.8776578758313428,
+   "_Var(log10 x)": 69.91663594682478
+  },
+  "alpha_conditional P(x>1|AB)": {
+   "α∈[0,0.5)": 0.44208497685560416,
+   "α∈[0.5,1.0)": 0.026609181952920138,
+   "α∈[1.0,1.5)": 0.0
+  },
+  "max x / p for α≥1 (algebraically ≤ η ≤ 1)": 0.9878059777869959
+ },
+ "independent_kappa1": {
+  "summary": {
+   "n": 500000,
+   "P(x>1)": 0.227144,
+   "P(x>1 | AB)": 0.454568,
+   "median log10 x | AB": -0.9521887114275813,
+   "5% log10 x | AB": -13.345064564540818,
+   "95% log10 x | AB": 10.653031759759317,
+   "std log10 x | AB": 7.342868678250655,
+   "P_lower mean": 0.23285089976193257,
+   "P_lower mean | AB": 0.46580800374871995,
+   "P(P_lower>0.5 | AB)": 0.461637253293751,
+   "P(P_lower>0.9 | AB)": 0.43496317160312553,
+   "P(P_lower<0.01 | AB)": 0.4487103059497565,
+   "P(0.01<P_lower<0.9 | AB)": 0.11632652244711794
+  },
+  "SIA": {
+   "P_SIA(x>1)": 1.0,
+   "P_SIA(x>1 | AB)": 1.0,
+   "P_lower SIA": 1.0,
+   "effective sample size (ESS)": 1.0,
+   "share of the heaviest single sample": 1.0,
+   "log10 max S": 3332.031307430309
+  }
+ },
+ "independent_kappa_open": {
+  "summary": {
+   "n": 500000,
+   "P(x>1)": 0.478816,
+   "P(x>1 | AB)": 0.957898,
+   "median log10 x | AB": 40.90465384993517,
+   "5% log10 x | AB": 1.161903303291034,
+   "95% log10 x | AB": 80.94623457259843,
+   "std log10 x | AB": 25.3476037262325,
+   "P_lower mean": 0.4787729876757263,
+   "P_lower mean | AB": 0.9577643456222543,
+   "P(P_lower>0.5 | AB)": 0.9579024017475984,
+   "P(P_lower>0.9 | AB)": 0.9518210151914637,
+   "P(P_lower<0.01 | AB)": 0.030230892643522723,
+   "P(0.01<P_lower<0.9 | AB)": 0.017948092165013623
+  },
+  "SIA": {
+   "P_SIA(x>1)": 1.0,
+   "P_SIA(x>1 | AB)": 1.0,
+   "P_lower SIA": 1.0,
+   "effective sample size (ESS)": 1.0,
+   "share of the heaviest single sample": 1.0,
+   "log10 max S": 3236.3231972585904
+  }
+ },
+ "kappa_upper_end": {
+  "κ ≤ 1e0": {
+   "P(x>1|AB)": 0.15731,
+   "P(x>1)": 0.07858333333333334,
+   "P_lower mean (SSA)": 0.08177599226472279,
+   "P_lower mean | AB (SSA)": 0.1642044234385748,
+   "P_SIA(x>1)": 1.0,
+   "P_lower SIA": 1.0,
+   "P_lower mean | AB, per chain (SSA)": 0.1590673963484744,
+   "P_lower mean | AB, single pool, same subset": 0.16162964087333498,
+   "same majority verdict": 0.9981481481481481
+  },
+  "κ ≤ 1e6": {
+   "P(x>1|AB)": 0.25722333333333336,
+   "P(x>1)": 0.12816666666666668,
+   "P_lower mean (SSA)": 0.12898245805889805,
+   "P_lower mean | AB (SSA)": 0.2589939855537296,
+   "P_SIA(x>1)": 1.0,
+   "P_lower SIA": 1.0,
+   "P_lower mean | AB, per chain (SSA)": 0.23803995893349567,
+   "P_lower mean | AB, single pool, same subset": 0.2589196986712831,
+   "same majority verdict": 0.9786286286286286
+  },
+  "κ ≤ 1e12": {
+   "P(x>1|AB)": 0.39276,
+   "P(x>1)": 0.19592666666666667,
+   "P_lower mean (SSA)": 0.19625446963504892,
+   "P_lower mean | AB (SSA)": 0.39407472952875877,
+   "P_SIA(x>1)": 1.0,
+   "P_lower SIA": 1.0,
+   "P_lower mean | AB, per chain (SSA)": 0.3176973968739615,
+   "P_lower mean | AB, single pool, same subset": 0.39498817806934633,
+   "same majority verdict": 0.9204204204204204
+  },
+  "κ ≤ 1e24": {
+   "P(x>1|AB)": 0.62229,
+   "P(x>1)": 0.3103066666666667,
+   "P_lower mean (SSA)": 0.310218474834734,
+   "P_lower mean | AB (SSA)": 0.6229119866296767,
+   "P_SIA(x>1)": 1.0,
+   "P_lower SIA": 1.0,
+   "P_lower mean | AB, per chain (SSA)": 0.44921720597852455,
+   "P_lower mean | AB, single pool, same subset": 0.6197750009149021,
+   "same majority verdict": 0.8263263263263263
+  },
+  "κ ≤ 1e48": {
+   "P(x>1|AB)": 0.8088466666666667,
+   "P(x>1)": 0.40313333333333334,
+   "P_lower mean (SSA)": 0.4031042794689335,
+   "P_lower mean | AB (SSA)": 0.8094246729718084,
+   "P_SIA(x>1)": 1.0,
+   "P_lower SIA": 1.0,
+   "P_lower mean | AB, per chain (SSA)": 0.566609863124129,
+   "P_lower mean | AB, single pool, same subset": 0.8102407495323338,
+   "same majority verdict": 0.753003003003003
+  },
+  "κ ≤ 1e84": {
+   "P(x>1|AB)": 0.8905033333333333,
+   "P(x>1)": 0.44386,
+   "P_lower mean (SSA)": 0.44388329053374403,
+   "P_lower mean | AB (SSA)": 0.8913080450330862,
+   "P_SIA(x>1)": 1.0,
+   "P_lower SIA": 1.0,
+   "P_lower mean | AB, per chain (SSA)": 0.6178475211743862,
+   "P_lower mean | AB, single pool, same subset": 0.8905517762145516,
+   "same majority verdict": 0.7237737737737737
+  }
+ },
+ "N_upper_end": {
+  "N ≤ 1e6": {
+   "κ open": 0.8786633333333334,
+   "κ=1": 0.00841
+  },
+  "N ≤ 1e10": {
+   "κ open": 0.8842566666666667,
+   "κ=1": 0.04239333333333333
+  },
+  "N ≤ 1e15": {
+   "κ open": 0.8888033333333333,
+   "κ=1": 0.1016
+  },
+  "N ≤ 1e20": {
+   "κ open": 0.8916466666666667,
+   "κ=1": 0.15514666666666665
+  }
+ },
+ "eta_lower_end": {
+  "eta ≥ 1e-3": {
+   "κ open": 0.9292733333333333,
+   "κ=1": 0.19656333333333334
+  },
+  "eta ≥ 1e-6": {
+   "κ open": 0.9166733333333333,
+   "κ=1": 0.17985
+  },
+  "eta ≥ 1e-12": {
+   "κ open": 0.8916466666666667,
+   "κ=1": 0.15514666666666665
+  },
+  "eta ≥ 1e-20": {
+   "κ open": 0.8571533333333333,
+   "κ=1": 0.13358666666666666
+  }
+ },
+ "bimodality": {
+  "κ open, wide (main)": {
+   "P(0.01<P_lower<0.9 | AB)": 0.028111994450965745,
+   "std log10 x": 25.643108388571974
+  },
+  "κ open, narrow (×0.2)": {
+   "P(0.01<P_lower<0.9 | AB)": 0.0,
+   "std log10 x": 8.508867689692783
+  },
+  "κ=1, wide (main)": {
+   "P(0.01<P_lower<0.9 | AB)": 0.07078353430797141,
+   "std log10 x": 8.365703938985945
+  },
+  "κ=1, narrow (×0.2)": {
+   "P(0.01<P_lower<0.9 | AB)": 0.10275717639526198,
+   "std log10 x": 6.992874180614839
+  },
+  "independent κ=1, wide": {
+   "P(0.01<P_lower<0.9 | AB)": 0.11761371593190048,
+   "std log10 x": 7.331242937811894,
+   "median log10 x": -0.9294741917258391
+  },
+  "independent κ=1, narrow (×0.2)": {
+   "P(0.01<P_lower<0.9 | AB)": 0.2711910747747688,
+   "std log10 x": 2.941192677132731,
+   "median log10 x": -0.9353437452825796
+  }
+ },
+ "physical_ceiling_main": {
+  "share of samples bound by the ceiling": 0.063079,
+  "P(x>1 | AB)": 0.89026,
+  "P(x>1)": 0.44508,
+  "P_lower mean": 0.4450743931118791
+ },
+ "conditional_result_kappa1_alpha_ge1": {
+  "n": 333568,
+  "max x": 0.042133025669401615,
+  "max P_lower / p": 0.9878059697342346,
+  "P_lower mean (SSA)": 1.4643635041384076e-06,
+  "SIA": {
+   "P_SIA(x>1)": 0.0,
+   "P_SIA(x>1 | AB)": 0.0,
+   "P_lower SIA": 1.4827441908382492e-06,
+   "effective sample size (ESS)": 333567.99370801495,
+   "share of the heaviest single sample": 3.128552523792591e-06,
+   "log10 max S": 0.018528475512477948
+  }
+ },
+ "c_sensitivity": {
+  "c=0.27": {
+   "κ open": 0.24037020000000003,
+   "κ=1": 0.042157530000000006
+  },
+  "c=0.39": {
+   "κ open": 0.34720140000000005,
+   "κ=1": 0.060894210000000004
+  },
+  "c=0.5": {
+   "κ open": 0.44513,
+   "κ=1": 0.0780695
+  },
+  "c=0.67": {
+   "κ open": 0.5964742000000001,
+   "κ=1": 0.10461313000000001
+  }
+ }
+}

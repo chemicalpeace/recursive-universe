@@ -1,0 +1,985 @@
+{
+ "sccs_n": 167,
+ "sccs_n_families": 75,
+ "sccs_god_distribution": {
+  "1": 68,
+  "2": 47,
+  "3": 13,
+  "4": 39
+ },
+ "sccs_correlation": {
+  "hierarchy": {
+   "hierarchy": 1.0,
+   "population": 0.72,
+   "writing": 0.52,
+   "money": 0.52,
+   "god": 0.33
+  },
+  "population": {
+   "hierarchy": 0.72,
+   "population": 1.0,
+   "writing": 0.45,
+   "money": 0.5,
+   "god": 0.37
+  },
+  "writing": {
+   "hierarchy": 0.52,
+   "population": 0.45,
+   "writing": 1.0,
+   "money": 0.48,
+   "god": 0.34
+  },
+  "money": {
+   "hierarchy": 0.52,
+   "population": 0.5,
+   "writing": 0.48,
+   "money": 1.0,
+   "god": 0.21
+  },
+  "god": {
+   "hierarchy": 0.33,
+   "population": 0.37,
+   "writing": 0.34,
+   "money": 0.21,
+   "god": 1.0
+  }
+ },
+ "sccs_ordinal": {
+  "information_remaining": {
+   "LR": 11.24,
+   "df": 2,
+   "p": 0.003625517842247882,
+   "dAIC": 7.24
+  },
+  "political_remaining": {
+   "LR": 0.71,
+   "df": 2,
+   "p": 0.6996786304102971,
+   "dAIC": -3.29
+  },
+  "AIC": {
+   "M0": 395.3,
+   "MS": 390.7,
+   "MB": 380.2,
+   "MSB": 383.5
+  },
+  "coef_MSB": {
+   "hierarchy_z": [
+    -0.175,
+    0.247,
+    0.47859589316217843
+   ],
+   "population_z": [
+    0.2,
+    0.276,
+    0.46840708186637214
+   ],
+   "writing_z": [
+    0.769,
+    0.247,
+    0.0018593240919031271
+   ],
+   "money_z": [
+    0.08,
+    0.205,
+    0.6976440812122244
+   ]
+  }
+ },
+ "sccs_binary": {
+  "information_remaining": {
+   "LR": 26.56,
+   "df": 2,
+   "p": 1.7081048418251309e-06,
+   "dAIC": 22.56
+  },
+  "political_remaining": {
+   "LR": 2.12,
+   "df": 2,
+   "p": 0.34678270146643725,
+   "dAIC": -1.88
+  },
+  "coef_MSB": {
+   "hierarchy_z": [
+    -0.194,
+    0.373,
+    0.6032651311574773
+   ],
+   "population_z": [
+    -0.372,
+    0.417,
+    0.37331013169268745
+   ],
+   "writing_z": [
+    1.677,
+    0.385,
+    1.3247522565543455e-05
+   ],
+   "money_z": [
+    -0.181,
+    0.321,
+    0.5720685774072531
+   ]
+  },
+  "wald_family_information": {
+   "W": 13.37,
+   "df": 2,
+   "p": 0.0012518360752526389
+  },
+  "wald_family_political": {
+   "W": 2.88,
+   "df": 2,
+   "p": 0.2371290131596657
+  }
+ },
+ "sccs_ordinal_family_bootstrap": {
+  "political": {
+   "W": 0.39,
+   "df": 2,
+   "p": 0.821970333454688,
+   "B": 300
+  },
+  "information": {
+   "W": 6.27,
+   "df": 2,
+   "p": 0.04339167376454704,
+   "B": 300
+  },
+  "coef_CI95": {
+   "hierarchy_z": [
+    -0.812,
+    0.447
+   ],
+   "population_z": [
+    -0.429,
+    0.952
+   ],
+   "writing_z": [
+    0.087,
+    1.371
+   ],
+   "money_z": [
+    -0.272,
+    0.509
+   ]
+  }
+ },
+ "sccs_VIF": {
+  "hierarchy_z": 2.66,
+  "population_z": 2.42,
+  "writing_z": 1.89,
+  "money_z": 1.63
+ },
+ "sccs_rate_by_hierarchy": [
+  [
+   1.0,
+   0.081,
+   74.0
+  ],
+  [
+   2.0,
+   0.302,
+   43.0
+  ],
+  [
+   3.0,
+   0.35,
+   20.0
+  ],
+  [
+   4.0,
+   0.611,
+   18.0
+  ],
+  [
+   5.0,
+   0.167,
+   12.0
+  ]
+ ],
+ "sccs_rate_by_writing": [
+  [
+   1.0,
+   0.075,
+   67.0
+  ],
+  [
+   2.0,
+   0.146,
+   41.0
+  ],
+  [
+   3.0,
+   0.056,
+   18.0
+  ],
+  [
+   4.0,
+   0.909,
+   11.0
+  ],
+  [
+   5.0,
+   0.567,
+   30.0
+  ]
+ ],
+ "seshat_n": 435,
+ "seshat_n_nga": 33,
+ "seshat_n_polities": 305,
+ "seshat_n_families": 62,
+ "seshat_msp_bin_rate": 0.474,
+ "seshat_correlation": {
+  "Pop": {
+   "Pop": 1.0,
+   "Terr": 0.89,
+   "Cap": 0.9,
+   "Hier": 0.88,
+   "Gov": 0.81,
+   "Info": 0.8,
+   "Money": 0.7,
+   "MSP": 0.69
+  },
+  "Terr": {
+   "Pop": 0.89,
+   "Terr": 1.0,
+   "Cap": 0.78,
+   "Hier": 0.78,
+   "Gov": 0.69,
+   "Info": 0.72,
+   "Money": 0.6,
+   "MSP": 0.6
+  },
+  "Cap": {
+   "Pop": 0.9,
+   "Terr": 0.78,
+   "Cap": 1.0,
+   "Hier": 0.9,
+   "Gov": 0.8,
+   "Info": 0.81,
+   "Money": 0.65,
+   "MSP": 0.67
+  },
+  "Hier": {
+   "Pop": 0.88,
+   "Terr": 0.78,
+   "Cap": 0.9,
+   "Hier": 1.0,
+   "Gov": 0.83,
+   "Info": 0.83,
+   "Money": 0.66,
+   "MSP": 0.68
+  },
+  "Gov": {
+   "Pop": 0.81,
+   "Terr": 0.69,
+   "Cap": 0.8,
+   "Hier": 0.83,
+   "Gov": 1.0,
+   "Info": 0.82,
+   "Money": 0.68,
+   "MSP": 0.71
+  },
+  "Info": {
+   "Pop": 0.8,
+   "Terr": 0.72,
+   "Cap": 0.81,
+   "Hier": 0.83,
+   "Gov": 0.82,
+   "Info": 1.0,
+   "Money": 0.71,
+   "MSP": 0.73
+  },
+  "Money": {
+   "Pop": 0.7,
+   "Terr": 0.6,
+   "Cap": 0.65,
+   "Hier": 0.66,
+   "Gov": 0.68,
+   "Info": 0.71,
+   "Money": 1.0,
+   "MSP": 0.69
+  },
+  "MSP": {
+   "Pop": 0.69,
+   "Terr": 0.6,
+   "Cap": 0.67,
+   "Hier": 0.68,
+   "Gov": 0.71,
+   "Info": 0.73,
+   "Money": 0.69,
+   "MSP": 1.0
+  }
+ },
+ "seshat_binary": {
+  "information_remaining": {
+   "LR": 19.18,
+   "df": 2,
+   "p": 6.845815101393908e-05,
+   "dAIC": 15.18
+  },
+  "political_remaining": {
+   "LR": 11.62,
+   "df": 5,
+   "p": 0.040304748730070644,
+   "dAIC": 1.62
+  },
+  "AIC": {
+   "M0": 315.2,
+   "MS": 225.9,
+   "MB": 212.4,
+   "MSB": 210.8
+  },
+  "coef_MSB": {
+   "Pop_z": [
+    0.01,
+    0.746,
+    0.9892354849724458
+   ],
+   "Terr_z": [
+    -0.788,
+    0.585,
+    0.17784256641363572
+   ],
+   "Cap_z": [
+    -0.161,
+    0.563,
+    0.7746691751900066
+   ],
+   "Hier_z": [
+    0.296,
+    0.539,
+    0.582415710651407
+   ],
+   "Gov_z": [
+    1.247,
+    0.429,
+    0.0036758218407604475
+   ],
+   "Info_z": [
+    1.856,
+    0.492,
+    0.00015944398500765609
+   ],
+   "Money_z": [
+    0.211,
+    0.361,
+    0.5577962884217664
+   ]
+  },
+  "wald_NGA_information": {
+   "W": 11.57,
+   "df": 2,
+   "p": 0.0030804972250018676
+  },
+  "wald_NGA_political": {
+   "W": 9.91,
+   "df": 5,
+   "p": 0.0778046090630985
+  },
+  "wald_family_information": {
+   "W": 12.06,
+   "df": 2,
+   "p": 0.00240908661868265
+  },
+  "wald_family_political": {
+   "W": 17.46,
+   "df": 5,
+   "p": 0.0037023488120704424
+  }
+ },
+ "seshat_VIF": {
+  "Pop_z": 14.2,
+  "Terr_z": 5.94,
+  "Cap_z": 5.9,
+  "Hier_z": 5.61,
+  "Gov_z": 4.79,
+  "Info_z": 4.94,
+  "Money_z": 2.4
+ },
+ "seshat_ols_continuous": {
+  "information_remaining": {
+   "LR": 56.01,
+   "df": 2,
+   "p": 6.879682743466592e-13,
+   "dAIC": 52.01
+  },
+  "political_remaining": {
+   "LR": 16.44,
+   "df": 5,
+   "p": 0.00568438867367136,
+   "dAIC": 6.44
+  },
+  "wald_NGA_information": {
+   "W": 55.75,
+   "df": 2,
+   "p": 7.853066193377786e-13
+  },
+  "wald_NGA_political": {
+   "W": 9.4,
+   "df": 5,
+   "p": 0.09427811972193835
+  },
+  "coef": {
+   "Pop_z": [
+    0.031,
+    0.067
+   ],
+   "Terr_z": [
+    -0.046,
+    0.05
+   ],
+   "Cap_z": [
+    0.012,
+    0.039
+   ],
+   "Hier_z": [
+    -0.008,
+    0.04
+   ],
+   "Gov_z": [
+    0.08,
+    0.049
+   ],
+   "Info_z": [
+    0.158,
+    0.044
+   ],
+   "Money_z": [
+    0.054,
+    0.032
+   ]
+  }
+ },
+ "seshat_NGA_fixed_effects": {
+  "information_remaining": {
+   "LR": 48.83,
+   "df": 2,
+   "p": 2.4924203752636087e-11,
+   "dAIC": 44.83
+  },
+  "political_remaining": {
+   "LR": 7.05,
+   "df": 5,
+   "p": 0.2166538796737921,
+   "dAIC": -2.95
+  },
+  "wald_NGA_information": {
+   "W": 21.64,
+   "df": 2,
+   "p": 2.0036115708931056e-05
+  },
+  "wald_NGA_political": {
+   "W": 2.57,
+   "df": 5,
+   "p": 0.7666673887017559
+  },
+  "coef": {
+   "Pop_z": [
+    0.025,
+    0.087
+   ],
+   "Terr_z": [
+    -0.041,
+    0.066
+   ],
+   "Cap_z": [
+    -0.006,
+    0.044
+   ],
+   "Hier_z": [
+    -0.019,
+    0.051
+   ],
+   "Gov_z": [
+    0.054,
+    0.046
+   ],
+   "Info_z": [
+    0.163,
+    0.061
+   ],
+   "Money_z": [
+    0.047,
+    0.045
+   ]
+  }
+ },
+ "sccs_world_religion": {
+  "n_world_religion": 63,
+  "moralizing_rate_world_religion": 0.492,
+  "moralizing_rate_local": 0.077
+ },
+ "E1_sccs_world_religion_controlled": {
+  "information_remaining": {
+   "LR": 4.46,
+   "df": 2,
+   "p": 0.10757782752485619,
+   "dAIC": 0.46
+  },
+  "political_remaining": {
+   "LR": 0.56,
+   "df": 2,
+   "p": 0.7568036892910388,
+   "dAIC": -3.44
+  },
+  "coef": {
+   "hierarchy_z": [
+    -0.187,
+    0.257
+   ],
+   "population_z": [
+    0.132,
+    0.285
+   ],
+   "writing_z": [
+    0.496,
+    0.26
+   ],
+   "money_z": [
+    0.098,
+    0.214
+   ],
+   "world_religion": [
+    1.876,
+    0.438
+   ]
+  }
+ },
+ "E1_sccs_local_religions_only": {
+  "n": 104,
+  "n_moralizing_god": 8,
+  "n_writing_4plus": 6,
+  "information_remaining": {
+   "LR": 1.5,
+   "df": 2,
+   "p": 0.47332952756554725,
+   "dAIC": -2.5
+  },
+  "political_remaining": {
+   "LR": 4.17,
+   "df": 2,
+   "p": 0.12412620145214263,
+   "dAIC": 0.17
+  },
+  "coef": {
+   "hierarchy_z": [
+    -0.096,
+    0.335
+   ],
+   "population_z": [
+    0.733,
+    0.373
+   ],
+   "writing_z": [
+    0.286,
+    0.43
+   ],
+   "money_z": [
+    0.231,
+    0.267
+   ]
+  }
+ },
+ "E2_seshat_info_without_religion": {
+  "n": 426,
+  "information_remaining": {
+   "LR": 11.15,
+   "df": 2,
+   "p": 0.0037909102117077184,
+   "dAIC": 7.15
+  },
+  "political_remaining": {
+   "LR": 15.27,
+   "df": 5,
+   "p": 0.009260454084439733,
+   "dAIC": 5.27
+  },
+  "wald_NGA_information": {
+   "W": 6.78,
+   "df": 2,
+   "p": 0.03378379939695175
+  },
+  "wald_NGA_political": {
+   "W": 12.24,
+   "df": 5,
+   "p": 0.03167725389056931
+  },
+  "coef": {
+   "Pop_z": [
+    -0.286,
+    0.751
+   ],
+   "Terr_z": [
+    -0.344,
+    0.563
+   ],
+   "Cap_z": [
+    0.025,
+    0.532
+   ],
+   "Hier_z": [
+    0.485,
+    0.528
+   ],
+   "Gov_z": [
+    1.264,
+    0.431
+   ],
+   "Info13_z": [
+    1.283,
+    0.465
+   ],
+   "Money_z": [
+    0.464,
+    0.349
+   ]
+  }
+ },
+ "seshat_infra_control": {
+  "n": 429,
+  "information_remaining": {
+   "LR": 18.17,
+   "df": 2,
+   "p": 0.00011338016847402834,
+   "dAIC": 14.17
+  },
+  "political_remaining": {
+   "LR": 11.7,
+   "df": 5,
+   "p": 0.03906358530311094,
+   "dAIC": 1.7
+  }
+ },
+ "EXPLORATORY": {
+  "note": "EXPLORATORY: not preregistered; does not enter the decision rule.",
+  "K1_sccs_hierarchy_categorical": {
+   "ordinal": {
+    "n": 167,
+    "information_remaining": {
+     "LR": 11.09,
+     "df": 2,
+     "p": 0.003902630359723643,
+     "dAIC": 7.09
+    },
+    "political_remaining": {
+     "LR": 17.11,
+     "df": 5,
+     "p": 0.0042943180802536805,
+     "dAIC": 7.11
+    },
+    "converged": true
+   },
+   "binary": {
+    "n": 167,
+    "information_remaining": {
+     "LR": 23.15,
+     "df": 2,
+     "p": 9.399154416268295e-06,
+     "dAIC": 19.15
+    },
+    "political_remaining": {
+     "LR": 14.09,
+     "df": 5,
+     "p": 0.015034874459800764,
+     "dAIC": 4.09
+    },
+    "converged": false
+   }
+  },
+  "K1b_sccs_categorical_world_religion": {
+   "ordinal": {
+    "n": 167,
+    "information_remaining": {
+     "LR": 4.31,
+     "df": 2,
+     "p": 0.11618601189255434,
+     "dAIC": 0.31
+    },
+    "political_remaining": {
+     "LR": 23.01,
+     "df": 5,
+     "p": 0.0003363698264300973,
+     "dAIC": 13.01
+    },
+    "converged": true
+   }
+  },
+  "K2_sccs_hierarchy_quadratic": {
+   "ordinal": {
+    "n": 167,
+    "information_remaining": {
+     "LR": 12.15,
+     "df": 2,
+     "p": 0.002295938407960725,
+     "dAIC": 8.15
+    },
+    "political_remaining": {
+     "LR": 16.73,
+     "df": 3,
+     "p": 0.0008044378372631447,
+     "dAIC": 10.73
+    },
+    "converged": true
+   },
+   "binary": {
+    "n": 167,
+    "information_remaining": {
+     "LR": 24.06,
+     "df": 2,
+     "p": 5.960960739238267e-06,
+     "dAIC": 20.06
+    },
+    "political_remaining": {
+     "LR": 12.18,
+     "df": 3,
+     "p": 0.006797847958938195,
+     "dAIC": 6.18
+    },
+    "converged": false
+   }
+  },
+  "K3_sccs_code5_excluded": {
+   "excluded": [
+    [
+     "Chinese",
+     1
+    ],
+    [
+     "Japanese",
+     2
+    ],
+    [
+     "Inca",
+     2
+    ],
+    [
+     "Kafa",
+     2
+    ],
+    [
+     "Ancient Romans",
+     1
+    ],
+    [
+     "Russians",
+     4
+    ],
+    [
+     "Punjabi",
+     4
+    ],
+    [
+     "Uttar Pradesh",
+     2
+    ],
+    [
+     "Annamese",
+     1
+    ],
+    [
+     "Ancient Khmer",
+     2
+    ],
+    [
+     "Thai",
+     2
+    ],
+    [
+     "Javanese",
+     1
+    ]
+   ],
+   "ordinal": {
+    "n": 155,
+    "information_remaining": {
+     "LR": 10.35,
+     "df": 2,
+     "p": 0.005649125982053494,
+     "dAIC": 6.35
+    },
+    "political_remaining": {
+     "LR": 3.99,
+     "df": 2,
+     "p": 0.1362560508593939,
+     "dAIC": -0.01
+    },
+    "converged": true
+   },
+   "binary": {
+    "n": 155,
+    "information_remaining": {
+     "LR": 19.73,
+     "df": 2,
+     "p": 5.197562693057399e-05,
+     "dAIC": 15.73
+    },
+    "political_remaining": {
+     "LR": 0.86,
+     "df": 2,
+     "p": 0.6502021069203049,
+     "dAIC": -3.14
+    },
+    "converged": false
+   }
+  },
+  "K4_sccs_east_se_asia": {
+   "regions": [
+    "China",
+    "Eastern Asia",
+    "Indo-China",
+    "Malesia"
+   ],
+   "n_east_se_asia": 21,
+   "moralizing_rate_east_se_asia": 0.048,
+   "moralizing_rate_other": 0.26,
+   "linear_ordinal": {
+    "n": 167,
+    "information_remaining": {
+     "LR": 13.31,
+     "df": 2,
+     "p": 0.001284821414068249,
+     "dAIC": 9.31
+    },
+    "political_remaining": {
+     "LR": 0.57,
+     "df": 2,
+     "p": 0.7502232821724453,
+     "dAIC": -3.43
+    },
+    "converged": true
+   },
+   "linear_binary": {
+    "n": 167,
+    "information_remaining": {
+     "LR": 28.23,
+     "df": 2,
+     "p": 7.393753612639454e-07,
+     "dAIC": 24.23
+    },
+    "political_remaining": {
+     "LR": 1.67,
+     "df": 2,
+     "p": 0.4329052844264092,
+     "dAIC": -2.33
+    },
+    "converged": false
+   },
+   "categorical_ordinal": {
+    "n": 167,
+    "information_remaining": {
+     "LR": 13.29,
+     "df": 2,
+     "p": 0.001301186814807864,
+     "dAIC": 9.29
+    },
+    "political_remaining": {
+     "LR": 10.44,
+     "df": 5,
+     "p": 0.06378177931506294,
+     "dAIC": 0.44
+    },
+    "converged": true
+   }
+  },
+  "sccs_rate_by_hierarchy": [
+   [
+    1.0,
+    0.081,
+    74.0
+   ],
+   [
+    2.0,
+    0.302,
+    43.0
+   ],
+   [
+    3.0,
+    0.35,
+    20.0
+   ],
+   [
+    4.0,
+    0.611,
+    18.0
+   ],
+   [
+    5.0,
+    0.167,
+    12.0
+   ]
+  ],
+  "sccs_coding_notes": {
+   "Babylonians": 1,
+   "Javanese": 1,
+   "Hebrews": 4
+  },
+  "sccs_coding_notes_world_religion": {
+   "Babylonians": 0.0,
+   "Javanese": 1.0,
+   "Hebrews": 0.0
+  },
+  "S1_seshat_hier_quadratic": {
+   "information_remaining": {
+    "LR": 21.04,
+    "df": 2,
+    "p": 2.6977933416870458e-05,
+    "dAIC": 17.04
+   },
+   "political_remaining": {
+    "LR": 19.41,
+    "df": 6,
+    "p": 0.0035220998520069805,
+    "dAIC": 7.41
+   }
+  },
+  "S2_seshat_east_se_asia_excluded": {
+   "n": 356,
+   "n_excluded": 79,
+   "information_remaining": {
+    "LR": 16.41,
+    "df": 2,
+    "p": 0.00027336091243812646,
+    "dAIC": 12.41
+   },
+   "political_remaining": {
+    "LR": 10.84,
+    "df": 5,
+    "p": 0.05464722386014025,
+    "dAIC": 0.84
+   }
+  },
+  "S3_seshat_language_family_clustered": {
+   "main_model_information": {
+    "W": 12.06,
+    "df": 2,
+    "p": 0.00240908661868265
+   },
+   "main_model_political": {
+    "W": 17.46,
+    "df": 5,
+    "p": 0.0037023488120704424
+   },
+   "no_sacred_texts_information": {
+    "W": 4.86,
+    "df": 2,
+    "p": 0.0879053248198931
+   },
+   "no_sacred_texts_political": {
+    "W": 11.12,
+    "df": 5,
+    "p": 0.049052198139753346
+   }
+  },
+  "rough_indicators_information_remaining": {
+   "sccs_ordinal": {
+    "exp_dAIC_2": 37.3,
+    "exp_dBIC_2": 1.65
+   },
+   "seshat_binary": {
+    "exp_dAIC_2": 1976.9,
+    "exp_dBIC_2": 33.58
+   }
+  }
+ }
+}
